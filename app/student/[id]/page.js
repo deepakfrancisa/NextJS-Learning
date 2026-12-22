@@ -1,5 +1,7 @@
 import { students } from "../../data/students";
 
+export const instant = false;
+
 export default async function StudentDetails({ params }) {
   const { id } = await params;
 
