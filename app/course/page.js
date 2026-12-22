@@ -3,10 +3,10 @@ export default function CoursePage(){
         <div>
             <h1>Course Offered</h1>
             <ul>
-                <li>JavaScript</li>
-                <li>React.js</li>
-                <li>Next.js</li>
-                <li>Digital Marketing</li>
+                <li>MCA</li>
+                <li>MBA</li>
+                <li>BCA</li>
+                <li>BBA</li>
             </ul>
         </div>
     );
