@@ -1,17 +1,20 @@
 export const students = [
-  {
-    id: 101,
+   {
+    id: 1,
     name: "Deepak",
+    email: "deepak@example.com",
     course: "MCA",
   },
   {
-    id: 102,
-    name: "Raju",
-    course: "BCA",
+    id: 2,
+    name: "Arun",
+    email: "arun@example.com",
+    course: "MCA",
   },
   {
-    id: 103,
-    name: "Arun",
-    course: "MBA",
+    id: 3,
+    name: "Priya",
+    email: "priya@example.com",
+    course: "MSc Computer Science",
   },
 ];
